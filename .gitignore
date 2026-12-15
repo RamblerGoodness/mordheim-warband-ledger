@@ -1,0 +1,4 @@
+dist/
+Mordheim-*.json
+.env*
+node_modules/
